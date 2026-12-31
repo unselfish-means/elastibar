@@ -26,7 +26,7 @@ BarStore.LAYERS = { "behind", "normal", "above", "top" }
 -- use. Items (including toys), mounts, battle pets, and account macros are allowed; spells,
 -- pet actions, and character macros are class- or character-specific and are refused.
 -- macroIndex is the dropped macro's index; account macros are 1..maxAccountMacros.
-BarStore.ACCOUNT_REFUSAL = "Account bars hold items, toys, mounts, pets, and account macros."
+BarStore.ACCOUNT_REFUSAL = "This is an account bar, so it can't hold spells, pet actions, or character macros. Use a character bar for those."
 
 function BarStore.AccountAllows(content, macroIndex, maxAccountMacros)
     local kind = content and content.kind
