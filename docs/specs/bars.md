@@ -23,7 +23,8 @@ Every bar has a scope, shown as a badge on its label in edit mode.
 
 - **Decided**: Account bars share both layout and contents.
 - **Decided**: Dropping a spell, a pet action, or a character macro on an account bar is rejected
-  with a short message ("Account bars hold items, toys, mounts, pets, and account macros.") and
+  with a short message ("This is an account bar, so it can't hold spells, pet actions, or character
+  macros. Use a character bar for those.") and
   stays on the cursor. There's no allowlist.
   - Contents placed on an account bar before this rule existed are left as they are.
 - **Why**: Account bars are for things every character has, such as a hearthstone, food, and shared
